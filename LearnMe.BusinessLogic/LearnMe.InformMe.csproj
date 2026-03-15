@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LearnMe.BusinessEntities\LearnMe.DefineMe.csproj" />
+    <ProjectReference Include="..\LearnMe.HepMe\LearnMe.HepMe.csproj" />
+    <ProjectReference Include="..\LearnMe.PersistMe\LearnMe.PersistMe.csproj" />
+  </ItemGroup>
+
+</Project>

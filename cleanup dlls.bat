@@ -1,0 +1,3 @@
+F:
+cd \My Docs\Documents\Visual Studio 2022\Projects\LearnMe
+for /d /r . %%d in (bin,obj) do @if exist "%%d" rd /s/q "%%d"

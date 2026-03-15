@@ -1,0 +1,358 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Dialogs\dlgDiscovery.cs" />
+    <Compile Remove="Dialogs\dlgDiscovery.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="Dialogs\dlgDiscovery.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Images\executing.gif" />
+    <None Remove="Images\Icons\ignition.jpg" />
+    <None Remove="Images\Icons\launch.jpg" />
+    <None Remove="Images\Icons\reload.jpg" />
+    <None Remove="Images\landed.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\executing.gif" />
+    <Content Include="Images\Icons\ignition.jpg" />
+    <Content Include="Images\Icons\launch.jpg" />
+    <Content Include="Images\Icons\reload.jpg" />
+    <Content Include="Images\landed.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LearnMe.BusinessEntities\LearnMe.DefineMe.csproj" />
+    <ProjectReference Include="..\LearnMe.BusinessLogic\LearnMe.InformMe.csproj" />
+    <ProjectReference Include="..\LearnMe.CaptureMe\LearnMe.ExecuteMe.csproj" />
+    <ProjectReference Include="..\LearnMe.HepMe\LearnMe.HepMe.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Custom Controls\ActivityAction\ccActivityActionItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\ActivityAction\ccActivityActionItem.Designer.cs">
+      <DependentUpon>ccActivityActionItem.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\ActivityAction\ccActivityActionList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\ActivityAction\ccActivityActionList.Designer.cs">
+      <DependentUpon>ccActivityActionList.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\ActivityAction\ccScalarDataAction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\ActivityAction\ccScalarDataAction.Designer.cs">
+      <DependentUpon>ccScalarDataAction.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccAlgorithm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccAlgorithm.Designer.cs">
+      <DependentUpon>ccAlgorithm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccCondition.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccCondition.Designer.cs">
+      <DependentUpon>ccCondition.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperand.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperand.Designer.cs">
+      <DependentUpon>ccOperand.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperation.Designer.cs">
+      <DependentUpon>ccOperation.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperationList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\AlgorithmBuilder\ccOperationList.Designer.cs">
+      <DependentUpon>ccOperationList.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\ccCustomTreeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\ccCustomTreeView.Designer.cs">
+      <DependentUpon>ccCustomTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Custom Controls\ccExecutionStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Custom Controls\ccExecutionStep.Designer.cs">
+      <DependentUpon>ccExecutionStep.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgAlgorithm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgAlgorithm.Designer.cs">
+      <DependentUpon>dlgAlgorithm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgCondition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgCondition.Designer.cs">
+      <DependentUpon>dlgCondition.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgFunction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgFunction.Designer.cs">
+      <DependentUpon>dlgFunction.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgOperand.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgOperand.Designer.cs">
+      <DependentUpon>dlgOperand.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgOperation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AlgorithmBuilder\dlgOperation.Designer.cs">
+      <DependentUpon>dlgOperation.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\dlgActivityRuleDefinition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgActivityRuleDefinition.Designer.cs">
+      <DependentUpon>dlgActivityRuleDefinition.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\dlgElementRuleDefinition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgElementRuleDefinition.Designer.cs">
+      <DependentUpon>dlgElementRuleDefinition.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\dlgNavigation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgNavigation.Designer.cs">
+      <DependentUpon>dlgNavigation.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Dialogs\dlgRuleTestResult.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgRuleTestResult.Designer.cs">
+      <DependentUpon>dlgRuleTestResult.cs</DependentUpon>
+    </Compile>
+    <Compile Update="frmForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmForm.Designer.cs">
+      <DependentUpon>frmForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Update="User Controls\ucActivity.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucActivity.Designer.cs">
+      <DependentUpon>ucActivity.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucAdmin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucAdmin.Designer.cs">
+      <DependentUpon>ucAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucCapture.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucCapture.Designer.cs">
+      <DependentUpon>ucCapture.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucElementInteraction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucElementInteraction.Designer.cs">
+      <DependentUpon>ucElementInteraction.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucElementInteractionSequence.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucElementInteractionSequence.Designer.cs">
+      <DependentUpon>ucElementInteractionSequence.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucElementLocator.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucElementLocator.Designer.cs">
+      <DependentUpon>ucElementLocator.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucElementUsage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucElementUsage.Designer.cs">
+      <DependentUpon>ucElementUsage.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucExecutionConfig.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucExecutionConfig.Designer.cs">
+      <DependentUpon>ucExecutionConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucExecutionStepListView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucExecutionStepListView.Designer.cs">
+      <DependentUpon>ucExecutionStepListView.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucFunction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucFunction.Designer.cs">
+      <DependentUpon>ucFunction.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucGeneralAlert.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucGeneralAlert.Designer.cs">
+      <DependentUpon>ucGeneralAlert.cs</DependentUpon>
+    </Compile>
+    <Compile Update="User Controls\ucTabularElementRule.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User Controls\ucTabularElementRule.Designer.cs">
+      <DependentUpon>ucTabularElementRule.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Custom Controls\ActivityAction\ccActivityActionItem.resx">
+      <DependentUpon>ccActivityActionItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\ActivityAction\ccActivityActionList.resx">
+      <DependentUpon>ccActivityActionList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\ActivityAction\ccScalarDataAction.resx">
+      <DependentUpon>ccScalarDataAction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\AlgorithmBuilder\ccAlgorithm.resx">
+      <DependentUpon>ccAlgorithm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\AlgorithmBuilder\ccCondition.resx">
+      <DependentUpon>ccCondition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\AlgorithmBuilder\ccOperand.resx">
+      <DependentUpon>ccOperand.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\AlgorithmBuilder\ccOperation.resx">
+      <DependentUpon>ccOperation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\AlgorithmBuilder\ccOperationList.resx">
+      <DependentUpon>ccOperationList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\ccCustomTreeView.resx">
+      <DependentUpon>ccCustomTreeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Custom Controls\ccExecutionStep.resx">
+      <DependentUpon>ccExecutionStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\AlgorithmBuilder\dlgAlgorithm.resx">
+      <DependentUpon>dlgAlgorithm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\AlgorithmBuilder\dlgCondition.resx">
+      <DependentUpon>dlgCondition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\AlgorithmBuilder\dlgFunction.resx">
+      <DependentUpon>dlgFunction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\AlgorithmBuilder\dlgOperand.resx">
+      <DependentUpon>dlgOperand.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\AlgorithmBuilder\dlgOperation.resx">
+      <DependentUpon>dlgOperation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\dlgActivityRuleDefinition.resx">
+      <DependentUpon>dlgActivityRuleDefinition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\dlgElementRuleDefinition.resx">
+      <DependentUpon>dlgElementRuleDefinition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\dlgNavigation.resx">
+      <DependentUpon>dlgNavigation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Dialogs\dlgRuleTestResult.resx">
+      <DependentUpon>dlgRuleTestResult.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="frmForm.resx">
+      <DependentUpon>frmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucActivity.resx">
+      <DependentUpon>ucActivity.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucAdmin.resx">
+      <DependentUpon>ucAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucCapture.resx">
+      <DependentUpon>ucCapture.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucElementInteraction.resx">
+      <DependentUpon>ucElementInteraction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucElementInteractionSequence.resx">
+      <DependentUpon>ucElementInteractionSequence.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucElementLocator.resx">
+      <DependentUpon>ucElementLocator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucElementUsage.resx">
+      <DependentUpon>ucElementUsage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucExecutionConfig.resx">
+      <DependentUpon>ucExecutionConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucExecutionStepListView.resx">
+      <DependentUpon>ucExecutionStepListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucFunction.resx">
+      <DependentUpon>ucFunction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucGeneralAlert.resx">
+      <DependentUpon>ucGeneralAlert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="User Controls\ucTabularElementRule.resx">
+      <DependentUpon>ucTabularElementRule.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <Generator>SettingsSingleFileGenerator</Generator>
+    </None>
+  </ItemGroup>
+
+</Project>

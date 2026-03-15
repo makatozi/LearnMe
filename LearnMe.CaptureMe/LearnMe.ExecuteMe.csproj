@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LearnMe.BusinessEntities\LearnMe.DefineMe.csproj" />
+    <ProjectReference Include="..\LearnMe.DriveMe\LearnMe.DriveMe.csproj" />
+  </ItemGroup>
+
+</Project>
