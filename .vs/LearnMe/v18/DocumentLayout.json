@@ -1,0 +1,399 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.consoleme\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|solutionrelative:learnme.consoleme\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.driveme\\seleniumdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|solutionrelative:learnme.driveme\\seleniumdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.driveme\\betting\\bettingorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|solutionrelative:learnme.driveme\\betting\\bettingorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.driveme\\babydriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|solutionrelative:learnme.driveme\\babydriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.businessentities\\enumerations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|solutionrelative:learnme.businessentities\\enumerations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963EF47D-3D57-4CE4-8836-14C03CEC7D2E}|LearnMe.RestMe\\LearnMe.RestMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.restme\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963EF47D-3D57-4CE4-8836-14C03CEC7D2E}|LearnMe.RestMe\\LearnMe.RestMe.csproj|solutionrelative:learnme.restme\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.driveme\\betting\\bettingtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C681E1C-863A-43B2-847B-5D276DCAEB38}|LearnMe.DriveMe\\LearnMe.DriveMe.csproj|solutionrelative:learnme.driveme\\betting\\bettingtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\learnme.hepme\\mischelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|solutionrelative:learnme.hepme\\mischelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDADD3C-0D56-4C2E-85D4-C9499E0C404C}|LearnMe.CaptureMe\\LearnMe.ExecuteMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.captureme\\automationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FDADD3C-0D56-4C2E-85D4-C9499E0C404C}|LearnMe.CaptureMe\\LearnMe.ExecuteMe.csproj|solutionrelative:learnme.captureme\\automationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.showme\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|solutionrelative:learnme.showme\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\learnme.hepme\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|solutionrelative:learnme.hepme\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.consoleme\\settings.job||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|solutionrelative:learnme.consoleme\\settings.job||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\learnme.hepme\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E30126-B9F6-499F-8809-CEF87BFA27A0}|LearnMe.HepMe\\LearnMe.HepMe.csproj|solutionrelative:learnme.hepme\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.consoleme\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84171F61-6954-4C1F-9425-D77EF9C739A0}|LearnMe.ConsoleMe\\LearnMe.ConsoleMe.csproj|solutionrelative:learnme.consoleme\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Source\\Extension_DetectEvents\\popup.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963EF47D-3D57-4CE4-8836-14C03CEC7D2E}|LearnMe.RestMe\\LearnMe.RestMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.restme\\controllers\\capturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963EF47D-3D57-4CE4-8836-14C03CEC7D2E}|LearnMe.RestMe\\LearnMe.RestMe.csproj|solutionrelative:learnme.restme\\controllers\\capturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Source\\Extension_DetectEvents\\detectEvents.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.businessentities\\abstractbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|solutionrelative:learnme.businessentities\\abstractbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.businessentities\\data\\dataitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B984682-5859-4DAE-9F5D-C3F12195A083}|LearnMe.BusinessEntities\\LearnMe.DefineMe.csproj|solutionrelative:learnme.businessentities\\data\\dataitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.showme\\frmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|solutionrelative:learnme.showme\\frmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDADD3C-0D56-4C2E-85D4-C9499E0C404C}|LearnMe.CaptureMe\\LearnMe.ExecuteMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.captureme\\processthis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FDADD3C-0D56-4C2E-85D4-C9499E0C404C}|LearnMe.CaptureMe\\LearnMe.ExecuteMe.csproj|solutionrelative:learnme.captureme\\processthis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|f:\\my docs\\documents\\visual studio 2022\\projects\\learnme\\learnme.showme\\custom controls\\cccustomtreeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACEF1860-F8D7-4CC0-A18A-EA8BF81D4922}|LearnMe.ShowMe\\LearnMe.ShowMe.csproj|solutionrelative:learnme.showme\\custom controls\\cccustomtreeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Source\\Extension_DetectEvents\\popup.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 824,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "LearnMe.HepMe\\DatabaseHelper.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\DatabaseHelper.cs",
+              "RelativeToolTip": "LearnMe.HepMe\\DatabaseHelper.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAswJkAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T06:36:39.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "detectEvents.js",
+              "DocumentMoniker": "F:\\Source\\Extension_DetectEvents\\detectEvents.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\detectEvents.js",
+              "ToolTip": "F:\\Source\\Extension_DetectEvents\\detectEvents.js",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\detectEvents.js",
+              "ViewState": "AgIAAAcCAAAAAAAAAAAawPICAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-28T00:59:02.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeleniumDriver.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\SeleniumDriver.cs",
+              "RelativeDocumentMoniker": "LearnMe.DriveMe\\SeleniumDriver.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\SeleniumDriver.cs",
+              "RelativeToolTip": "LearnMe.DriveMe\\SeleniumDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:13:13.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BettingOrchestrator.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\Betting\\BettingOrchestrator.cs",
+              "RelativeDocumentMoniker": "LearnMe.DriveMe\\Betting\\BettingOrchestrator.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\Betting\\BettingOrchestrator.cs",
+              "RelativeToolTip": "LearnMe.DriveMe\\Betting\\BettingOrchestrator.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAWwKMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T06:45:56.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmailHelper.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\EmailHelper.cs",
+              "RelativeDocumentMoniker": "LearnMe.HepMe\\EmailHelper.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\EmailHelper.cs",
+              "RelativeToolTip": "LearnMe.HepMe\\EmailHelper.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAewCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T02:57:51.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "popup.js",
+              "DocumentMoniker": "F:\\Source\\Extension_DetectEvents\\popup.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\popup.js",
+              "ToolTip": "F:\\Source\\Extension_DetectEvents\\popup.js",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\popup.js",
+              "ViewState": "AgIAAM4RAAAAAAAAAAApwGoSAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-26T04:49:19.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "popup.html",
+              "DocumentMoniker": "F:\\Source\\Extension_DetectEvents\\popup.html",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\popup.html",
+              "ToolTip": "F:\\Source\\Extension_DetectEvents\\popup.html",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Source\\Extension_DetectEvents\\popup.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T04:49:04.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProcessThis.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.CaptureMe\\ProcessThis.cs",
+              "RelativeDocumentMoniker": "LearnMe.CaptureMe\\ProcessThis.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.CaptureMe\\ProcessThis.cs",
+              "RelativeToolTip": "LearnMe.CaptureMe\\ProcessThis.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAtwCsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T01:27:47.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BettingTypes.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\Betting\\BettingTypes.cs",
+              "RelativeDocumentMoniker": "LearnMe.DriveMe\\Betting\\BettingTypes.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\Betting\\BettingTypes.cs",
+              "RelativeToolTip": "LearnMe.DriveMe\\Betting\\BettingTypes.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAWwDQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:09:20.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AutomationManager.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.CaptureMe\\AutomationManager.cs",
+              "RelativeDocumentMoniker": "LearnMe.CaptureMe\\AutomationManager.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.CaptureMe\\AutomationManager.cs",
+              "RelativeToolTip": "LearnMe.CaptureMe\\AutomationManager.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:59:14.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\Program.cs",
+              "RelativeDocumentMoniker": "LearnMe.ConsoleMe\\Program.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\Program.cs",
+              "RelativeToolTip": "LearnMe.ConsoleMe\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAIAwwF4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:23:23.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ccCustomTreeView.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\Custom Controls\\ccCustomTreeView.cs",
+              "RelativeDocumentMoniker": "LearnMe.ShowMe\\Custom Controls\\ccCustomTreeView.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\Custom Controls\\ccCustomTreeView.cs",
+              "RelativeToolTip": "LearnMe.ShowMe\\Custom Controls\\ccCustomTreeView.cs",
+              "ViewState": "AgIAACYEAAAAAAAAAIAwwDIEAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:24:12.703Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 531,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enumerations.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\Enumerations.cs",
+              "RelativeDocumentMoniker": "LearnMe.BusinessEntities\\Enumerations.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\Enumerations.cs",
+              "RelativeToolTip": "LearnMe.BusinessEntities\\Enumerations.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA6wDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T00:38:12.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\App.config",
+              "RelativeDocumentMoniker": "LearnMe.ShowMe\\App.config",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\App.config",
+              "RelativeToolTip": "LearnMe.ShowMe\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-02T09:07:17.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AbstractBE.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\AbstractBE.cs",
+              "RelativeDocumentMoniker": "LearnMe.BusinessEntities\\AbstractBE.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\AbstractBE.cs",
+              "RelativeToolTip": "LearnMe.BusinessEntities\\AbstractBE.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA2wCYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T03:27:34.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CaptureController.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.RestMe\\Controllers\\CaptureController.cs",
+              "RelativeDocumentMoniker": "LearnMe.RestMe\\Controllers\\CaptureController.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.RestMe\\Controllers\\CaptureController.cs",
+              "RelativeToolTip": "LearnMe.RestMe\\Controllers\\CaptureController.cs",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAQwFQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T12:54:09.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmForm.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\frmForm.cs",
+              "RelativeDocumentMoniker": "LearnMe.ShowMe\\frmForm.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ShowMe\\frmForm.cs",
+              "RelativeToolTip": "LearnMe.ShowMe\\frmForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAhwCYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:24:19.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\App.config",
+              "RelativeDocumentMoniker": "LearnMe.ConsoleMe\\App.config",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\App.config",
+              "RelativeToolTip": "LearnMe.ConsoleMe\\App.config",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-21T04:59:48.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BabyDriver.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\BabyDriver.cs",
+              "RelativeDocumentMoniker": "LearnMe.DriveMe\\BabyDriver.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.DriveMe\\BabyDriver.cs",
+              "RelativeToolTip": "LearnMe.DriveMe\\BabyDriver.cs",
+              "ViewState": "AgIAAPIIAAAAAAAAAAAlwOMIAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:52:29.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MiscHelper.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\MiscHelper.cs",
+              "RelativeDocumentMoniker": "LearnMe.HepMe\\MiscHelper.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.HepMe\\MiscHelper.cs",
+              "RelativeToolTip": "LearnMe.HepMe\\MiscHelper.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T02:02:00.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Settings.job",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\Settings.job",
+              "RelativeDocumentMoniker": "LearnMe.ConsoleMe\\Settings.job",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.ConsoleMe\\Settings.job",
+              "RelativeToolTip": "LearnMe.ConsoleMe\\Settings.job",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-02T11:23:23.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.RestMe\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "LearnMe.RestMe\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.RestMe\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "LearnMe.RestMe\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T02:33:28.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataItem.cs",
+              "DocumentMoniker": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\Data\\DataItem.cs",
+              "RelativeDocumentMoniker": "LearnMe.BusinessEntities\\Data\\DataItem.cs",
+              "ToolTip": "F:\\My Docs\\Documents\\Visual Studio 2022\\Projects\\LearnMe\\LearnMe.BusinessEntities\\Data\\DataItem.cs",
+              "RelativeToolTip": "LearnMe.BusinessEntities\\Data\\DataItem.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAASwFsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T03:23:06.369Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

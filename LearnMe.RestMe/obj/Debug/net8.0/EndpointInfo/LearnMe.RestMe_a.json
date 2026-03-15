@@ -1,0 +1,4177 @@
+{
+  "x-generator": "NSwag v14.0.7.0 (NJsonSchema v11.0.0.0 (Newtonsoft.Json v13.0.0.0))",
+  "openapi": "3.0.0",
+  "info": {
+    "title": "My Title",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/Capture": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetAll",
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/authenticate": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_Authenticate",
+        "requestBody": {
+          "x-name": "userData",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/User"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/{id}": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_Get",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/test": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_Test",
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CommenceCapture": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_Commence",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/AddEvent": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_AddEvent",
+        "requestBody": {
+          "x-name": "capturedData",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_AddCapture"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/ConcludeCapture": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_Conclude",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/RefineCapture": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_RefineCapture",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/HighlightItem": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_HighlightItem",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/TestCapture": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_TestCapture",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetLocatorDefinitionForElementRuleLocator": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetLocatorDefinitionForElementRuleLocator",
+        "parameters": [
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetInteractionDefinition": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetInteractionDefinition",
+        "parameters": [
+          {
+            "name": "elementInteractionId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetInteractionDefinition_Locator": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetInteractionDefinition_Locator",
+        "parameters": [
+          {
+            "name": "locatorId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetLocatorDefinitionForElementRulIdentification": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetLocatorDefinitionForElementRulIdentification",
+        "parameters": [
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/SaveRefinedCapture": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_SaveRefinedCapture",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateLocatorDefinitionForElementRuleLocator": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateLocatorDefinitionForElementRuleLocator",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateLocatorDefinitionForElementRuleIdentification": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateLocatorDefinitionForElementRuleIdentification",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateGenericLocatorDefinition": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateGenericLocatorDefinition",
+        "requestBody": {
+          "x-name": "captureParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CaptureCommonData"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/RenameElementRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_RenameElementRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/RenameElementIdentifyRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_RenameElementIdentifyRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/RenameElementUsageRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_RenameElementUsageRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementUsageRuleTabularRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementUsageRuleTabularRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementTabularUsageRule_FindDataRowProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementTabularUsageRule_FindDataRowProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementTabularUsageRule_FindDataColumnProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementTabularUsageRule_FindDataColumnProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateActivityRule_ScopeProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateActivityRule_ScopeProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateActivityRule_IdentifyingProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateActivityRule_IdentifyingProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementTabularCellRule_FindElementProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementTabularCellRule_FindElementProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteElementTabularUsageRule_FindDataRowProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteElementTabularUsageRule_FindDataRowProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteStandardInput_FindElementDefinition": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteStandardInput_FindElementDefinition",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteStandardInput_SetElementDefinition": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteStandardInput_SetElementDefinition",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteElementTabularUsageRule_FindDataColumnProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteElementTabularUsageRule_FindDataColumnProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteElementTabularCellRule_FindElementProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteElementTabularCellRule_FindElementProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementTabularUsageRule_FindHeaderProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementTabularUsageRule_FindHeaderProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteElementTabularUsageRule_FindHeaderProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteElementTabularUsageRule_FindHeaderProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateStandardInput_FindElementDefinition": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateStandardInput_FindElementDefinition",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateStandardInput_SetElementDefinition": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateStandardInput_SetElementDefinition",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteActivityRule_ScopeProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteActivityRule_ScopeProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/DeleteActivityRule_IdentificationProcedure": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_DeleteActivityRule_IdentificationProcedure",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateTabularCellRule": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateTabularCellRule",
+        "parameters": [
+          {
+            "name": "tabularUsageRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateProject": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateProject",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateActivityRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateActivityRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementRuleIdentification": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementRuleIdentification",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/CreateElementUsageRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_CreateElementUsageRule",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateElementRuleLocator": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateElementRuleLocator",
+        "requestBody": {
+          "x-name": "configParams",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateElementUsageRule_InputSpecification": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateElementUsageRule_InputSpecification",
+        "requestBody": {
+          "x-name": "inputDetail",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_InputSpecification"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/RemoveElementUsageRule_InputSpecification": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_RemoveElementUsageRule_InputSpecification",
+        "requestBody": {
+          "x-name": "inputDetail",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_InputSpecification"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateElementRule_UsageRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateElementRule_UsageRule",
+        "requestBody": {
+          "x-name": "p_param",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_ConfigDetail"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateTabularCellRule": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateTabularCellRule",
+        "requestBody": {
+          "x-name": "p_tabularCellRule",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIParameters_TabularcellRule"
+              }
+            }
+          },
+          "required": true,
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetTargetList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetTargetList",
+        "parameters": [
+          {
+            "name": "captureContext",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          },
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetProjectList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetProjectList",
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementRuleList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementRuleList",
+        "parameters": [
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementRuleDetail": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementRuleDetail",
+        "parameters": [
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementUsageRuleList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementUsageRuleList",
+        "parameters": [
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementRuleUsageRuleList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementRuleUsageRuleList",
+        "parameters": [
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetActivityRuleList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetActivityRuleList",
+        "parameters": [
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetActivityRuleDetail": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetActivityRuleDetail",
+        "parameters": [
+          {
+            "name": "activityRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementIdentificationRuleList": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementIdentificationRuleList",
+        "parameters": [
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/GetElementRuleLocator": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_GetElementRuleLocator",
+        "parameters": [
+          {
+            "name": "projectId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          },
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Capture/UpdateElementRuleIdentificationRule": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "operationId": "Capture_UpdateElementRuleIdentificationRule",
+        "parameters": [
+          {
+            "name": "elementRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          },
+          {
+            "name": "elementIdentificationRuleId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/WeatherForecast/GetTest": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "WeatherForecast_GetTest",
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "User": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "APIResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "isSuccess": {
+            "type": "boolean"
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "responseData": {
+            "nullable": true
+          }
+        }
+      },
+      "CaptureCommonData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "captureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "captureTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "captureEventDetail": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "captureContext": {
+            "type": "string",
+            "nullable": true
+          },
+          "targetItem": {
+            "type": "string",
+            "nullable": true
+          },
+          "genericId": {
+            "type": "string",
+            "nullable": true
+          },
+          "elementRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "elementRuleLocatorId": {
+            "type": "string",
+            "nullable": true
+          },
+          "activityRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "activityScopeProcedureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "activityIdentificationProcedureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "elementIdentificationRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "elementReadRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "elementInputRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "tabularElementFindRowProcedureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "tabularElementFindColumnHeaderProcedureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "refinedInteractionDetail": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "useElementLocatorRule": {
+            "type": "boolean"
+          },
+          "locatorDirection": {
+            "type": "string",
+            "nullable": true
+          },
+          "constantIdentifier": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "InteractWithElement": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "procedureId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "locateElementDetail": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/LocateElement"
+              }
+            ]
+          },
+          "inputDetail": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InputSpecification"
+              }
+            ]
+          },
+          "nextStep": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "isEmpty": {
+            "type": "boolean"
+          }
+        }
+      },
+      "LocateElement": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "locator": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementBranch"
+              }
+            ]
+          },
+          "targetAttributeDetail": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementAttributeSpecification"
+              }
+            ]
+          },
+          "locatorDirection": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementPathDirectionEnum"
+              }
+            ]
+          },
+          "selectionActivity": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityItem"
+              }
+            ]
+          }
+        }
+      },
+      "ElementBranch": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementType": {
+            "$ref": "#/components/schemas/ElementTypeEnum"
+          },
+          "branchId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "elementName": {
+            "type": "string",
+            "nullable": true
+          },
+          "isFocalElement": {
+            "type": "boolean"
+          },
+          "attributeList": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ElementAttribute"
+            }
+          },
+          "childElementList": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ElementBranch"
+            }
+          },
+          "innerText": {
+            "type": "string",
+            "nullable": true
+          },
+          "isDisplayed": {
+            "type": "boolean"
+          },
+          "isHighlighted": {
+            "type": "boolean"
+          },
+          "isExpanded": {
+            "type": "boolean"
+          },
+          "expansionMarkup": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentElement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementBranch"
+              }
+            ]
+          }
+        }
+      },
+      "ElementTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Unknown",
+          "Button",
+          "Link",
+          "TextBox",
+          "CheckBox",
+          "RadioButton",
+          "Select",
+          "SelectOption",
+          "TextArea",
+          "Label",
+          "Span",
+          "Div",
+          "Table",
+          "TableHeaderRow",
+          "TableRow",
+          "TableCell",
+          "Break",
+          "Input",
+          "IFrame"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "ElementAttribute": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "value": {
+            "type": "string",
+            "nullable": true
+          },
+          "isTargetAttribute": {
+            "type": "boolean"
+          },
+          "valueList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "ElementAttributeSpecification": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "attributeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "attributeValue": {
+            "nullable": true
+          }
+        }
+      },
+      "ElementPathDirectionEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Descendant",
+          "Ancestor"
+        ],
+        "enum": [
+          0,
+          1
+        ]
+      },
+      "ActivityItem": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/AbstractBE"
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "activityItemContextId": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ActivityItemContextIdentifier"
+                  }
+                ]
+              },
+              "title": {
+                "type": "string",
+                "nullable": true
+              },
+              "effectiveActivity": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/Activity"
+                  }
+                ]
+              },
+              "effectiveActivitySwitch": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ActivitySwitch"
+                  }
+                ]
+              },
+              "isMarkedForDeletion": {
+                "type": "boolean"
+              },
+              "originalActivityItemContextId": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ActivityItemContextIdentifier"
+                  }
+                ]
+              },
+              "activityId": {
+                "type": "integer",
+                "format": "int32",
+                "nullable": true
+              },
+              "activitySwitchId": {
+                "type": "integer",
+                "format": "int32",
+                "nullable": true
+              },
+              "activityItemType": {
+                "$ref": "#/components/schemas/ActivityItemTypeEnum"
+              },
+              "isBreakpoint": {
+                "type": "boolean"
+              },
+              "executionContextId": {
+                "type": "string",
+                "format": "guid",
+                "nullable": true
+              }
+            }
+          }
+        ]
+      },
+      "ActivityItemContextIdentifier": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activityPlanId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activityPlanSequenceNumber": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activityId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activitySwitchId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activitySwitchConditional": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "parentActivityId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "parentActivitySwitchId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nestingSequenceNumber": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "actionSequenceNumber": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "parentNestingSequenceNumber": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "parentActionSequenceNumber": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "branchLevel": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        }
+      },
+      "Activity": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activityName": {
+            "type": "string",
+            "nullable": true
+          },
+          "activityType": {
+            "$ref": "#/components/schemas/ActivityItemTypeEnum"
+          },
+          "effectiveVersion": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Version"
+              }
+            ]
+          },
+          "effectiveRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityRule"
+              }
+            ]
+          },
+          "functionalData": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityFunctionalData"
+              }
+            ]
+          },
+          "operationalData": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityOperationalData"
+              }
+            ]
+          },
+          "myFunctionUsage": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InbuiltFunctionUsage"
+              }
+            ]
+          },
+          "result": {
+            "nullable": true
+          },
+          "executionMode": {
+            "$ref": "#/components/schemas/ExecutionModeEnum"
+          }
+        }
+      },
+      "ActivityItemTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Unknown",
+          "Activity",
+          "ActivitySwitch",
+          "Activity_ResultBased",
+          "Activity_Verification",
+          "Activity_Unresolved",
+          "ActivitySwitch_Unresolved"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "Version": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "versionId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "versionTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "versionNumberPart1": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "versionNumberPart2": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "versionNumber": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "ActivityRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ruleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "effectiveVersion": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Version"
+              }
+            ]
+          },
+          "howToScope": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/FindElementRule"
+              }
+            ]
+          },
+          "howToIdentify": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/IdentifyElementRule"
+              }
+            ]
+          },
+          "howToImplement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityImplementationRule"
+              }
+            ]
+          }
+        }
+      },
+      "FindElementRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementFindRuleId": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "findingProcedure": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "IdentifyElementRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementIdentifyRuleId": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "projectId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "identifyingProcedure": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "isUseFindRule": {
+            "type": "boolean"
+          },
+          "constantIdentifier": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "ActivityImplementationRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementRuleList": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ElementRule"
+            }
+          },
+          "howToCommence": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "howToComplete": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "howToCancel": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "ElementRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ruleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ruleName": {
+            "type": "string",
+            "nullable": true
+          },
+          "howToFindElement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/FindElementRule"
+              }
+            ]
+          },
+          "howToIdentifyElementList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/IdentifyElementDetail"
+            }
+          },
+          "howToUseElementList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/ElementUsageDetail"
+            }
+          },
+          "effectiveVersion": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Version"
+              }
+            ]
+          },
+          "isExclusion": {
+            "type": "boolean"
+          }
+        }
+      },
+      "IdentifyElementDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "alias": {
+            "type": "string",
+            "nullable": true
+          },
+          "howToIdentifyElement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/IdentifyElementRule"
+              }
+            ]
+          }
+        }
+      },
+      "ElementUsageDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementUsageRuleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "alias": {
+            "type": "string",
+            "nullable": true
+          },
+          "howToUseElement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/UseElementRule"
+              }
+            ]
+          },
+          "sequenceNumber": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "UseElementRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementUsageRuleId": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "projectId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "inputRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementInputRule"
+              }
+            ]
+          },
+          "readRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementReadRule"
+              }
+            ]
+          },
+          "tabularRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/UseTabularElementRule"
+              }
+            ]
+          }
+        }
+      },
+      "ElementInputRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementGroupType": {
+            "$ref": "#/components/schemas/InputGroupTypeEnum"
+          },
+          "standardValueFindAndSetRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/StandardInputValueFindAndSetRule"
+              }
+            ]
+          },
+          "customValueFindAndSetRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/CustomInputValueFindAndSetRule"
+              }
+            ]
+          }
+        }
+      },
+      "InputGroupTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Unknown",
+          "Click",
+          "TextEntry",
+          "SingleSelect",
+          "MultiSelect",
+          "ListSingleSelect",
+          "ListMultiSelect",
+          "CustomSelect",
+          "TextInputSelect",
+          "Table",
+          "Date"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "StandardInputValueFindAndSetRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "findRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InputValueFindRule"
+              }
+            ]
+          },
+          "setRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InputValueSetRule"
+              }
+            ]
+          },
+          "verifyRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InputValueVerifyRule"
+              }
+            ]
+          }
+        }
+      },
+      "InputValueFindRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "howToFindValue": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "InputValueSetRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "howToSetValue": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "InputValueVerifyRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "verifyValueLocator": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementBranch"
+              }
+            ]
+          },
+          "targetProperty": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementAttributeSpecification"
+              }
+            ]
+          },
+          "locatorDirection": {
+            "$ref": "#/components/schemas/ElementPathDirectionEnum"
+          }
+        }
+      },
+      "CustomInputValueFindAndSetRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "howToInvokeSelector": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "findAndSetRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/StandardInputValueFindAndSetRule"
+              }
+            ]
+          },
+          "howToDismissSelector": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "ElementReadRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementGroupType": {
+            "$ref": "#/components/schemas/InputGroupTypeEnum"
+          },
+          "howToReadElement": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          }
+        }
+      },
+      "UseTabularElementRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tabularRuleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dataRowLocator": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "rowHeaderLocator": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "dataColumnLocator": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "cellRuleList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/TableCellRule"
+            }
+          }
+        }
+      },
+      "TableCellRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cellRuleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "textIdentifier": {
+            "type": "string",
+            "nullable": true
+          },
+          "positionalIdentifier_Start": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "positionalIdentifier_End": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "derivedTextIdentifier": {
+            "type": "string",
+            "nullable": true
+          },
+          "howToFindCellItem": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InteractWithElement"
+              }
+            ]
+          },
+          "howToUseCellItem": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/UseElementRule"
+              }
+            ]
+          }
+        }
+      },
+      "ActivityFunctionalData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "actionList": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ActivityAction"
+            }
+          },
+          "dataItemTagList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/DataItemTag"
+            }
+          }
+        }
+      },
+      "ActivityAction": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dataRequested": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/DataItemTag"
+            }
+          },
+          "sequenceNumber": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "isBreakpoint": {
+            "type": "boolean"
+          },
+          "isEnabled": {
+            "type": "boolean"
+          },
+          "actionResultDetail": {
+            "type": "string",
+            "format": "binary"
+          },
+          "isExecuting": {
+            "type": "boolean"
+          },
+          "actionType": {
+            "$ref": "#/components/schemas/ActivityActionTypeEnum"
+          },
+          "processMode": {
+            "$ref": "#/components/schemas/ProcessModeEnum"
+          }
+        }
+      },
+      "DataItemTag": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tagName": {
+            "type": "string",
+            "nullable": true
+          },
+          "myDataItem": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/DataItem"
+              }
+            ]
+          },
+          "elementRequestType": {
+            "$ref": "#/components/schemas/ElementRequestTypeEnum"
+          },
+          "elementResponseType": {
+            "$ref": "#/components/schemas/ElementResponseTypeEnum"
+          }
+        }
+      },
+      "DataItem": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/AbstractBE"
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "elementIdentifierDetail": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ElementIdentifierKey"
+                  }
+                ]
+              },
+              "executionContextId": {
+                "type": "string",
+                "format": "guid"
+              },
+              "elementSourceSequenceNumber": {
+                "type": "integer",
+                "format": "int32",
+                "nullable": true
+              },
+              "dataType": {
+                "$ref": "#/components/schemas/DataTypeEnum"
+              },
+              "elementType": {
+                "$ref": "#/components/schemas/ElementTypeEnum"
+              },
+              "scalarValue": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ScalarData"
+                  }
+                ]
+              },
+              "scalarValueList": {
+                "type": "array",
+                "nullable": true,
+                "items": {
+                  "$ref": "#/components/schemas/ScalarData"
+                }
+              },
+              "tabularValue": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/TabularData"
+                  }
+                ]
+              },
+              "verifiedValue": {
+                "nullable": true,
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/ScalarData"
+                  }
+                ]
+              },
+              "dynamicDataValue": {
+                "nullable": true
+              },
+              "potentialValueList": {
+                "type": "object",
+                "nullable": true,
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ScalarData"
+                  }
+                }
+              },
+              "referencedByActivityActionList": {
+                "type": "array",
+                "nullable": true,
+                "items": {
+                  "$ref": "#/components/schemas/ActivityAction"
+                }
+              },
+              "isEnabled": {
+                "type": "boolean"
+              },
+              "displayValue": {
+                "type": "string",
+                "nullable": true
+              },
+              "isEmpty": {
+                "type": "boolean"
+              }
+            }
+          }
+        ]
+      },
+      "ElementIdentifierKey": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementRuleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "aliasList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "elementIdentifier": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "DataTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Text",
+          "Number",
+          "Date",
+          "Boolean",
+          "Tabular",
+          "Clickable",
+          "Other"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "ScalarData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "textValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "numericValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dateValue": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "booleanValue": {
+            "type": "boolean",
+            "nullable": true
+          }
+        }
+      },
+      "TabularData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tableName": {
+            "type": "string",
+            "nullable": true
+          },
+          "columns": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "$ref": "#/components/schemas/TabularColumn"
+            }
+          },
+          "rows": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ColumnData"
+              }
+            }
+          },
+          "count": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "columnCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "TabularColumn": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "columnIdentifier": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ColumnIdentity"
+              }
+            ]
+          },
+          "colSpan": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dataType": {
+            "$ref": "#/components/schemas/DataTypeEnum"
+          },
+          "potentialValues": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ScalarData"
+            }
+          }
+        }
+      },
+      "ColumnIdentity": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "columnNumber": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "columnName": {
+            "type": "string",
+            "nullable": true
+          },
+          "columnTag": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "ColumnData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "identity": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ColumnIdentity"
+              }
+            ]
+          },
+          "data": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/DataItem"
+              }
+            ]
+          }
+        }
+      },
+      "AbstractBE": {
+        "type": "object",
+        "x-abstract": true,
+        "additionalProperties": false,
+        "properties": {
+          "driverElement": {
+            "nullable": true
+          },
+          "associatedElementRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ElementRule"
+              }
+            ]
+          },
+          "associatedUsageElementRule": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/UseElementRule"
+              }
+            ]
+          },
+          "sourceElementId": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "tag": {
+            "type": "string",
+            "nullable": true
+          },
+          "controlType": {
+            "$ref": "#/components/schemas/InputGroupTypeEnum"
+          }
+        }
+      },
+      "ElementRequestTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Value",
+          "IsExists"
+        ],
+        "enum": [
+          0,
+          1
+        ]
+      },
+      "ElementResponseTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "ElementNotFound",
+          "ElementFound",
+          "ValueResolved",
+          "ValueUnResolved"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "ActivityActionTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "ScalarData",
+          "TabularData",
+          "SubActivity",
+          "Switch"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "ProcessModeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Input",
+          "Read",
+          "Verify"
+        ],
+        "enum": [
+          0,
+          1,
+          2
+        ]
+      },
+      "ActivityOperationalData": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "activityRuleIdentifier": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "InbuiltFunctionUsage": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "myFunction": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InbuiltFunction"
+              }
+            ]
+          },
+          "myResult": {
+            "nullable": true
+          },
+          "parameterMapping": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "parentUsageDetail": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InbuiltFunctionUsage"
+              }
+            ]
+          }
+        }
+      },
+      "InbuiltFunction": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "functionId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "functionName": {
+            "type": "string",
+            "nullable": true
+          },
+          "myAlgorithm": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Algorithm"
+              }
+            ]
+          },
+          "resultType": {
+            "$ref": "#/components/schemas/FunctionResultTypeEnum"
+          },
+          "parameterList": {
+            "type": "array",
+            "nullable": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "returnValueReference": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "Algorithm": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "myCondition": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Condition"
+              }
+            ]
+          },
+          "operationList_TruePath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Operation"
+            }
+          },
+          "operationList_FalsePath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Operation"
+            }
+          },
+          "operationList_UnconditionalPath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Operation"
+            }
+          },
+          "myReturnValue": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operand"
+              }
+            ]
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "Condition": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "leftOperand": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operand"
+              }
+            ]
+          },
+          "operator": {
+            "$ref": "#/components/schemas/LogicalOperatorEnum"
+          },
+          "rightOperand": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operand"
+              }
+            ]
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "Operand": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "myDataTag": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/DataItemTag"
+              }
+            ]
+          },
+          "myOperation": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operation"
+              }
+            ]
+          },
+          "myCondition": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Condition"
+              }
+            ]
+          },
+          "operandType": {
+            "$ref": "#/components/schemas/OperandTypeEnum"
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "myFunctionUsage": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/InbuiltFunctionUsage"
+              }
+            ]
+          }
+        }
+      },
+      "Operation": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "leftOperand": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operand"
+              }
+            ]
+          },
+          "operator": {
+            "$ref": "#/components/schemas/OperationOperatorEnum"
+          },
+          "rightOperand": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Operand"
+              }
+            ]
+          },
+          "myAlgorithm": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Algorithm"
+              }
+            ]
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "OperationOperatorEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "None",
+          "Equals",
+          "Indicie",
+          "Division",
+          "Multiplication",
+          "Addition",
+          "Subtraction"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "OperandTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Undefined",
+          "Literal",
+          "GlobalDataItem",
+          "Condition",
+          "Operation",
+          "Function"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "LogicalOperatorEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "None",
+          "Exists",
+          "Or",
+          "And",
+          "EqualTo",
+          "Contains",
+          "LessThan",
+          "GreaterThan",
+          "LessThanOrEqualTo",
+          "GreaterThanOrEqualTo",
+          "Not",
+          "ParentActivityScopeIsValid"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "FunctionResultTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "WebElement",
+          "Boolean",
+          "Text"
+        ],
+        "enum": [
+          1,
+          2,
+          3
+        ]
+      },
+      "ExecutionModeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Normal",
+          "Recon"
+        ],
+        "enum": [
+          0,
+          1
+        ]
+      },
+      "ActivitySwitch": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "truePath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ActivityItem"
+            }
+          },
+          "falsePath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ActivityItem"
+            }
+          },
+          "unconditionalPath": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ActivityItem"
+            }
+          },
+          "validatingActivity": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/ActivityItem"
+              }
+            ]
+          },
+          "effectiveIteration": {
+            "nullable": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Iteration"
+              }
+            ]
+          }
+        }
+      },
+      "Iteration": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "repetition": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "repeatWhileTrue": {
+            "type": "boolean",
+            "nullable": true
+          }
+        }
+      },
+      "InputSpecification": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementUsageRuleId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "inputSpecificationId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "inputType": {
+            "$ref": "#/components/schemas/InputTypeEnum"
+          },
+          "specialKey": {
+            "$ref": "#/components/schemas/SpecialKeysEnum"
+          },
+          "inputText": {
+            "type": "string",
+            "nullable": true
+          },
+          "isUseDataValue": {
+            "type": "boolean"
+          },
+          "isSelectBeforeInput": {
+            "type": "boolean"
+          }
+        }
+      },
+      "InputTypeEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "Unknown",
+          "MouseClick",
+          "Keyboard"
+        ],
+        "enum": [
+          0,
+          1,
+          2
+        ]
+      },
+      "SpecialKeysEnum": {
+        "type": "integer",
+        "description": "",
+        "x-enumNames": [
+          "None",
+          "Esc",
+          "Up",
+          "Down",
+          "Left",
+          "Right",
+          "PgUp",
+          "PgDown",
+          "Home",
+          "End",
+          "Enter"
+        ],
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "APIParameters_AddCapture": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "captureId": {
+            "type": "string",
+            "nullable": true
+          },
+          "eventType": {
+            "type": "string",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "eventTimestamp": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        }
+      },
+      "APIParameters_ConfigDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "nullable": true
+          },
+          "genericTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "genericId": {
+            "type": "string",
+            "nullable": true
+          },
+          "genericVal1": {
+            "nullable": true
+          },
+          "genericVal2": {
+            "nullable": true
+          },
+          "genericVal3": {
+            "nullable": true
+          },
+          "genericVal4": {
+            "nullable": true
+          },
+          "genericVal5": {
+            "nullable": true
+          }
+        }
+      },
+      "APIParameters_InputSpecification": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "elementUsageRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "inputSpecificationId": {
+            "type": "string",
+            "nullable": true
+          },
+          "inputType": {
+            "type": "string",
+            "nullable": true
+          },
+          "specialKey": {
+            "type": "string",
+            "nullable": true
+          },
+          "inputText": {
+            "type": "string",
+            "nullable": true
+          },
+          "isUseDataValue": {
+            "type": "boolean"
+          },
+          "isSelectBeforeInput": {
+            "type": "boolean"
+          }
+        }
+      },
+      "APIParameters_TabularcellRule": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cellRuleId": {
+            "type": "string",
+            "nullable": true
+          },
+          "textIdentifier": {
+            "type": "string",
+            "nullable": true
+          },
+          "positionIdentifier_Start": {
+            "type": "string",
+            "nullable": true
+          },
+          "positionIdentifier_End": {
+            "type": "string",
+            "nullable": true
+          },
+          "usageDefintionType": {
+            "type": "string",
+            "nullable": true
+          },
+          "usageInputType": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      }
+    }
+  }
+}

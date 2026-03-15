@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="webjob-LearnMe-ConsoleMe-001" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^F:\\My\ Docs\\Documents\\Visual\ Studio\ 2022\\Projects\\LearnMe\\LearnMe\.ConsoleMe\\obj\\Release\\net10\.0-windows\\PubTmp\\Out\\$" />
+  </parameter>
+</parameters>

@@ -1,0 +1,1 @@
+dotnet LearnMe.ConsoleMe.dll %*
